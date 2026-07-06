@@ -1,0 +1,4 @@
+#!/bin/bash
+#simple output script
+
+echo "HELLO WORLD"

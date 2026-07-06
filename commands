@@ -1,0 +1,10 @@
+#!/bin/bash
+# script to run commands within
+echo
+clear
+echo "Hello 'whoami'"
+echo
+echo "Today is 'date'"
+echo
+echo "number of user login:'who | wc -|'"
+echo

@@ -1,0 +1,5 @@
+#/bin/bash
+#purpose = script for hello world 
+#modification = 02/07/2026
+#owner = mahesh
+echo "hello world"
